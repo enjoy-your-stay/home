@@ -52,3 +52,18 @@ h1 {
   background: var(--accent); color: #fff;
   font-weight: 500;
 }
+
+/* ── CONTATTI ── */
+.contacts {
+  display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center;
+  margin-top: 2rem;
+}
+.btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.8rem 1.6rem;
+  border: 1.5px solid transparent; border-radius: 999px;
+  font-weight: 500; text-decoration: none;
+}
+.btn svg { width: 1.15em; height: 1.15em; flex: none; }
+.btn-wa { background: #4f7a3a; color: #fff; }
+.btn-tel { border-color: #6b3f2a; color: #6b3f2a; }
